@@ -124,13 +124,7 @@ Task_03_AI_ML/
 │
 ├── notebook/
 │   └── task03.ipynb
-│
-├── src/
-│   ├── preprocessing.py
-│   ├── feature_engineering.py
-│   ├── model_training.py
-│   └── evaluation.py
-│
+|
 ├── models/
 │   └── best_churn_model.joblib
 │   └── best_churn_model.pkl
